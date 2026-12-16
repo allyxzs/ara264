@@ -1,0 +1,4 @@
+* text=auto
+*.ts linguist-language=TypeScript
+tools/** linguist-vendored
+assets/** linguist-vendored
