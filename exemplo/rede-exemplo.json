@@ -1,0 +1,6 @@
+{
+  "nome": "Rede Mãos da Terra",
+  "feiras": [{"nome": "Feira da Praça", "data": "2026-12-20", "bancas": 18, "visitantes_esperados": 900}],
+  "pecas": [{"nome": "Bolsa de crochê", "tecnica": "crochê", "preco_centavos": 8500, "estoque": 14}],
+  "encomendas": [{"peca": "Bolsa de crochê", "quantidade": 3, "prazo_dias": 9, "cliente": "Loja colaborativa"}]
+}
