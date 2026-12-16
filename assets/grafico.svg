@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340">
+<rect width="720" height="340" fill="#160b06"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">Artesanato em Rede — estoque, encomendas e feiras</text>
+<text x="36" y="120" font-family="sans-serif" font-size="18" fill="#fed7aa">Valor em estoque (R$)</text>
+<rect x="300" y="96" width="330" height="34" rx="17" fill="#431407"/>
+<rect x="300" y="96" width="330" height="34" rx="17" fill="#ea580c"/>
+<text x="642" y="120" font-family="sans-serif" font-size="18" fill="#fff">3796</text>
+<text x="36" y="196" font-family="sans-serif" font-size="18" fill="#fed7aa">Encomendas (R$)</text>
+<rect x="300" y="172" width="330" height="34" rx="17" fill="#431407"/>
+<rect x="300" y="172" width="94" height="34" rx="17" fill="#f59e0b"/>
+<text x="642" y="196" font-family="sans-serif" font-size="18" fill="#fff">1086</text>
+<text x="36" y="272" font-family="sans-serif" font-size="18" fill="#fed7aa">Visitantes esperados</text>
+<rect x="300" y="248" width="330" height="34" rx="17" fill="#431407"/>
+<rect x="300" y="248" width="135" height="34" rx="17" fill="#fdba74"/>
+<text x="642" y="272" font-family="sans-serif" font-size="18" fill="#fff">1550</text>
+</svg>
